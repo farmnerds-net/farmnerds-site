@@ -195,11 +195,11 @@
       "group": "Media & network",
       "note": "All platforms",
       "page": "https://tailscale.com/download",
-      "version": "1.106.3",
-      "date": "2026-12-03T19:14:35.065Z",
+      "version": "1.106.4",
+      "date": "2026-12-04T09:56:32.478Z",
       "url": "https://tailscale.com/changelog",
-      "found": "2026-12-03T19:14:35.065Z",
-      "file": "https://pkgs.tailscale.com/stable/tailscale-setup-1.106.3.exe",
+      "found": "2026-12-04T09:56:32.478Z",
+      "file": "https://pkgs.tailscale.com/stable/tailscale-setup-1.106.4.exe",
       "fileLabel": "Windows installer"
     },
     {
