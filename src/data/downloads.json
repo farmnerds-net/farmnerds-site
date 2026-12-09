@@ -97,11 +97,11 @@
       "group": "Homelab & servers",
       "note": "ISO installer",
       "page": "https://www.truenas.com/download-tn-scale/",
-      "version": "25.10.8",
-      "date": "",
+      "version": "27.0.0",
+      "date": "2026-12-09T01:39:18.598Z",
       "url": "",
-      "found": "2026-11-12T03:30:00.000Z",
-      "file": "https://download.sys.truenas.net/TrueNAS-SCALE-Goldeye/25.10.8/TrueNAS-SCALE-25.10.8.iso",
+      "found": "2026-12-09T01:39:18.598Z",
+      "file": "https://iso.sys.truenas.net/TrueNAS-27/27.0.0/TrueNAS-27.0.0.iso",
       "fileLabel": "ISO"
     },
     {
