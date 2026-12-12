@@ -41,11 +41,11 @@
       "group": "GPU drivers",
       "note": "Windows 10/11",
       "page": "https://www.intel.com/content/www/us/en/download/785597/intel-arc-iris-xe-graphics-windows.html",
-      "version": "32.0.101.9175",
-      "date": "2026-11-04T00:00:00.000Z",
+      "version": "32.0.101.9261",
+      "date": "2026-12-12T03:34:02.214Z",
       "url": "",
-      "found": "2026-11-12T03:30:00.000Z",
-      "file": "https://downloadmirror.intel.com/932449/gfx_win_101.9175.exe",
+      "found": "2026-12-12T03:34:02.214Z",
+      "file": "https://downloadmirror.intel.com/934965/gfx_win_101.9261.exe",
       "fileLabel": "Windows installer"
     },
     {
@@ -195,11 +195,11 @@
       "group": "Media & network",
       "note": "All platforms",
       "page": "https://tailscale.com/download",
-      "version": "1.106.4",
-      "date": "2026-12-04T09:56:32.478Z",
+      "version": "1.106.5",
+      "date": "2026-12-12T03:34:02.214Z",
       "url": "https://tailscale.com/changelog",
-      "found": "2026-12-04T09:56:32.478Z",
-      "file": "https://pkgs.tailscale.com/stable/tailscale-setup-1.106.4.exe",
+      "found": "2026-12-12T03:34:02.214Z",
+      "file": "https://pkgs.tailscale.com/stable/tailscale-setup-1.106.5.exe",
       "fileLabel": "Windows installer"
     },
     {
