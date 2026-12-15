@@ -195,11 +195,11 @@
       "group": "Media & network",
       "note": "All platforms",
       "page": "https://tailscale.com/download",
-      "version": "1.106.5",
-      "date": "2026-12-12T03:34:02.214Z",
+      "version": "1.106.6",
+      "date": "2026-12-15T08:12:13.935Z",
       "url": "https://tailscale.com/changelog",
-      "found": "2026-12-12T03:34:02.214Z",
-      "file": "https://pkgs.tailscale.com/stable/tailscale-setup-1.106.5.exe",
+      "found": "2026-12-15T08:12:13.935Z",
+      "file": "https://pkgs.tailscale.com/stable/tailscale-setup-1.106.6.exe",
       "fileLabel": "Windows installer"
     },
     {
@@ -237,11 +237,11 @@
       "group": "Bench tools",
       "note": "SD card flasher",
       "page": "https://www.raspberrypi.com/software/",
-      "version": "2.0.12",
-      "date": "2026-10-08T16:36:14Z",
-      "url": "https://github.com/raspberrypi/rpi-imager/releases/tag/v2.0.12",
-      "found": "2026-11-12T03:19:20.971Z",
-      "file": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/imager-v2.0.12.exe",
+      "version": "2.1.0",
+      "date": "2026-12-14T14:00:19Z",
+      "url": "https://github.com/raspberrypi/rpi-imager/releases/tag/v2.1.0",
+      "found": "2026-12-15T08:12:13.935Z",
+      "file": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.exe",
       "fileLabel": "Windows installer"
     },
     {
