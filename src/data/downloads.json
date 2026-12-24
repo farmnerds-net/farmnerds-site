@@ -73,7 +73,7 @@
       "date": "2026-11-25T16:07:05.616Z",
       "url": "",
       "found": "2026-11-25T16:07:05.616Z",
-      "file": "https://enterprise.proxmox.com/iso/proxmox-ve_9.3-1.iso",
+      "file": "https://download.proxmox.com/iso/proxmox-ve_9.3-1.iso",
       "fileLabel": "ISO"
     },
     {
@@ -87,7 +87,7 @@
       "date": "",
       "url": "",
       "found": "2026-11-12T03:20:51.889Z",
-      "file": "https://enterprise.proxmox.com/iso/proxmox-backup-server_4.2-1.iso",
+      "file": "https://download.proxmox.com/iso/proxmox-backup-server_4.2-1.iso",
       "fileLabel": "ISO"
     },
     {
