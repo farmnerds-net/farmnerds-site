@@ -279,11 +279,11 @@
       "group": "Bench tools",
       "note": "File archiver",
       "page": "https://www.7-zip.org/download.html",
-      "version": "26.06",
-      "date": "2026-11-07T11:45:33Z",
-      "url": "https://github.com/ip7z/7zip/releases/tag/26.06",
-      "found": "2026-11-12T03:19:20.971Z",
-      "file": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
+      "version": "26.07",
+      "date": "2026-12-30T09:41:44Z",
+      "url": "https://github.com/ip7z/7zip/releases/tag/26.07",
+      "found": "2026-12-30T12:29:47.538Z",
+      "file": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.exe",
       "fileLabel": "Windows 64-bit installer"
     }
   ]
