@@ -111,12 +111,12 @@
       "group": "Homelab & servers",
       "note": "Images for Pi, x86, VMs",
       "page": "https://www.home-assistant.io/installation/",
-      "version": "18.5",
-      "date": "2026-11-06T13:45:43Z",
-      "url": "https://github.com/home-assistant/operating-system/releases/tag/18.5",
-      "found": "2026-11-12T03:19:20.971Z",
-      "file": "",
-      "fileLabel": ""
+      "version": "19.0",
+      "date": "2026-12-30T21:21:25Z",
+      "url": "https://github.com/home-assistant/operating-system/releases/tag/19.0",
+      "found": "2026-12-31T00:49:59.837Z",
+      "file": "https://github.com/home-assistant/operating-system/releases/download/19.0/haos_generic-x86-64-19.0.img.xz",
+      "fileLabel": "x86-64 image"
     },
     {
       "id": "opnsense",
